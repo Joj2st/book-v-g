@@ -1,0 +1,35 @@
+# Local credentials and generated workspace state
+.env
+.env.*
+!.env.example
+.book-automation-state.json
+.uploads/
+
+# Local candidate data
+data/book-pipeline.csv
+data/.book-pipeline-backup-*.csv
+
+# Keep only the consolidated text reference; downloaded videos stay out of Git.
+assets/reference-videos/*
+!assets/reference-videos/文案与共鸣分析.md
+assets/models/
+# Local episode outputs
+episodes/*
+!episodes/README.md
+
+# Local agent/plugin state
+.agents/
+skills-lock.json
+tmp/
+docs/superpowers/
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+.cache/
+.parcel-cache/
+*.log
+
+# OS/editor noise
+.DS_Store

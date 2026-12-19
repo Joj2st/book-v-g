@@ -1,0 +1,24 @@
+{
+  "defaultProfile": "soft-male",
+  "profiles": {
+    "soft-male": {
+      "label": "柔和男声",
+      "intro": "soft-male/intro.mp3",
+      "reference": "soft-male/reference-10s.mp3"
+    },
+    "hong-kong-male": {
+      "label": "港风男声",
+      "intro": "hong-kong-male/intro.mp3",
+      "reference": "hong-kong-male/reference-10s.mp3"
+    },
+    "yunze-male": {
+      "label": "云泽男声（历史讲述）",
+      "intro": null,
+      "reference": "template-02-yunze/reference-10s.mp3",
+      "note": "模板 2 默认声线。素材来自老大提供的「云泽大叔.mp3」（14.4s 单人干声），本仓库只存参考音供剪映克隆；无 intro 音频，因为模板 2 不出开场、不念「今天分享的是」。"
+    }
+  },
+  "templateDefaults": {
+    "template-02": "yunze-male"
+  }
+}

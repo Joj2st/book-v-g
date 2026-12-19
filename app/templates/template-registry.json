@@ -1,0 +1,86 @@
+{
+  "default": "template-01",
+  "templates": [
+    {
+      "id": "template-01",
+      "name": "灯火慢叙",
+      "dir": "templates/shared-video-template",
+      "status": "active",
+      "kind": "atmosphere",
+      "intro": true,
+      "subtitles": true,
+      "imageMode": "atmosphere",
+      "imagesPerRows": 5,
+      "duration": {
+        "mode": "from-script",
+        "charsPerSecond": 4.5,
+        "minSeconds": 8,
+        "maxSeconds": 900,
+        "allowOver60Seconds": true
+      },
+      "note": "目录名沿用 shared-video-template（3 处脚本硬编码），对外称模板 1；时长跟字幕稿/口播走，不再固定 60 秒",
+      "tagline": "暖调 · 抒情 · 慢节奏；适合感悟/温情/共鸣/感情类题材",
+      "bestFor": [
+        "读书分享",
+        "人生感悟",
+        "亲情回忆",
+        "处世道理",
+        "共鸣向口播"
+      ]
+    },
+    {
+      "id": "template-02",
+      "name": "长卷慢移",
+      "dir": "templates/template-02-changjuan",
+      "status": "active",
+      "kind": "changjuan",
+      "intro": false,
+      "subtitles": true,
+      "imageMode": "long-scroll",
+      "requiredImages": [
+        "scroll.png"
+      ],
+      "duration": {
+        "mode": "from-script",
+        "charsPerSecond": 4.5,
+        "minSeconds": 20,
+        "maxSeconds": 900,
+        "allowOver60Seconds": true
+      },
+      "note": "竖屏 720x1280：不出开场页，顶部书名系统 + 中间横屏图带（一张长卷匀速左移）+ 图带内单句字幕；历史/典籍/处世类选题",
+      "tagline": "深墨 · 金色标题 · 长卷横移；适合历史/典籍/人物/处世类题材",
+      "bestFor": [
+        "历史典故",
+        "典籍金句",
+        "人物评传",
+        "处世道理",
+        "文化科普"
+      ]
+    },
+    {
+      "id": "template-03",
+      "name": "黑胶听书",
+      "dir": "templates/template-03-player",
+      "status": "active",
+      "kind": "player",
+      "intro": false,
+      "subtitles": true,
+      "imageMode": "player",
+      "duration": {
+        "mode": "from-script",
+        "charsPerSecond": 4.5,
+        "minSeconds": 20,
+        "maxSeconds": 900
+      },
+      "note": "720x960：黑胶播放器 UI（REC + 唱片卡 + 黑胶自转 + 播放器时间轴），满屏背景不换，逐句字幕；适合名著精读/听书/书评长视频",
+      "tagline": "黑胶播放器 · 听书栏目感；适合名著精读、书评、长口播",
+      "bestFor": [
+        "名著精读",
+        "听书",
+        "书评",
+        "文学解读",
+        "长口播"
+      ]
+    }
+  ]
+}

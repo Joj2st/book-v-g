@@ -1,0 +1,25 @@
+{
+  "id": "template-01",
+  "name": "灯火慢叙",
+  "kind": "atmosphere",
+  "version": 1,
+  "size": { "width": 720, "height": 960 },
+  "fps": 30,
+  "intro": {
+    "mode": "book-list",
+    "seconds": 5,
+    "sfx": true,
+    "note": "玻璃碎片拼接 → 六本书滚动 → 短黑场 → 结果页定格；正文页在 templates/shared-video-template/body 由 create-episode-preview.mjs 生成"
+  },
+  "images": {
+    "mode": "atmosphere",
+    "maxRowsPerScene": 5,
+    "aspect": "3:4",
+    "note": "result-bridge.png（开场结果页）+ ceil(正文行数/5) 张 atmosphere-K.png，每张承担 3-5 行字幕"
+  },
+  "script": {
+    "mode": "short",
+    "maxBodyLines": 21,
+    "maxBodyChars": 220
+  }
+}

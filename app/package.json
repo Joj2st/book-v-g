@@ -1,0 +1,14 @@
+{
+  "name": "book-video",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "test": "node scripts/run-tests.mjs",
+    "workflow": "node scripts/workflow-state.mjs",
+    "smoke:timings": "node scripts/tests/smoke-timing-fallback.mjs"
+  },
+  "dependencies": {
+    "msedge-tts": "^2.1.1"
+  }
+}

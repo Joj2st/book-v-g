@@ -1,0 +1,98 @@
+{
+  "id": "template-03",
+  "name": "黑胶听书",
+  "kind": "player",
+  "version": 1,
+  "size": {
+    "width": 720,
+    "height": 960
+  },
+  "fps": 30,
+  "intro": {
+    "mode": "none",
+    "seconds": 0,
+    "sfx": false,
+    "note": "不出封面页、不念「今天分享的是」：第 0 秒就是播放器页（REC + 唱片卡 + 书名），口播从书名开始"
+  },
+  "captionLeadIn": 0.4,
+  "layout": {
+    "rec": {
+      "left": 74,
+      "top": 106,
+      "size": 17
+    },
+    "card": {
+      "left": 148,
+      "top": 125,
+      "width": 302,
+      "coverHeight": 215,
+      "stripHeight": 70,
+      "radius": 10
+    },
+    "record": {
+      "centerX": 425,
+      "centerY": 250,
+      "diameter": 190,
+      "spinSeconds": 26
+    },
+    "title": {
+      "top": 424,
+      "size": 72
+    },
+    "subtitle": {
+      "size": 36
+    },
+    "author": {
+      "top": 520,
+      "size": 27
+    },
+    "english": {
+      "top": 558,
+      "size": 28
+    },
+    "caption": {
+      "top": 628,
+      "size": 38,
+      "stroke": 4
+    },
+    "player": {
+      "left": 100,
+      "right": 96,
+      "timeTop": 702,
+      "timeSize": 18,
+      "barTop": 720,
+      "ctrlTop": 740
+    },
+    "footer": {
+      "top": 800,
+      "size": 10
+    }
+  },
+  "palette": {
+    "bg": "#0b0f14",
+    "rec": "rgba(255,255,255,0.86)",
+    "strip": "#e8dcc4",
+    "stripText": "#5b5348",
+    "handle": "#7d6c4e",
+    "title": "#eaf4ff",
+    "titleStroke": "#1b3a5c",
+    "author": "#ffffff",
+    "english": "#dfe6ec",
+    "caption": "#ffffff",
+    "captionStroke": "#000000",
+    "player": "#c2c8d2",
+    "progressTrack": "rgba(255,255,255,0.28)",
+    "progressFill": "#f2f4f7"
+  },
+  "images": {
+    "background": "player-background.png",
+    "cover": "book-cover.png",
+    "recordPrefix": "record",
+    "maxRowsPerScene": 6,
+    "note": "背景满屏竖图 720x960；书封卡 book-cover.png（AI 出纹理，书名用 HTML 排）；唱片中心图 record-K.png 按 5 行一组轮播"
+  },
+  "script": {
+    "mode": "short",
+    "maxCaptionChars": 36
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "template-02",
+  "name": "长卷慢移",
+  "kind": "changjuan",
+  "version": 1,
+  "size": {
+    "width": 720,
+    "height": 1280
+  },
+  "fps": 30,
+  "intro": {
+    "mode": "none",
+    "seconds": 0,
+    "sfx": false,
+    "note": "不出开场封面页、不念「今天分享的是」：正片第 0 秒就是顶部书名 + 图带 + 第一句字幕"
+  },
+  "band": {
+    "top": 372,
+    "height": 528,
+    "scrollScale": 2.6,
+    "note": "横屏图带：720x528（1.36:1，对齐参考片 1080x800）。长卷总宽 = 720 * scrollScale，全程匀速左移"
+  },
+  "layout": {
+    "titleTop": 150,
+    "seriesTop": 250,
+    "kickerTop": 312,
+    "captionCenter": 0.53,
+    "watermarkTop": 1020
+  },
+  "palette": {
+    "bg": "#05080a",
+    "bgGlow": "#0d1417",
+    "gold": "#c9a468",
+    "cream": "#e8dcc8",
+    "muted": "#8d9188",
+    "caption": "#ffffff",
+    "captionShadow": "rgba(0, 0, 0, 0.94)",
+    "ruleLine": "rgba(201, 164, 104, 0.34)",
+    "watermark": "rgba(140, 132, 116, 0.11)"
+  },
+  "typography": {
+    "titleFont": "HeiSong",
+    "bodyFont": "HeiTi",
+    "titleSize": 76,
+    "seriesSize": 40,
+    "kickerSize": 27,
+    "captionSize": 40,
+    "captionSizeSmall": 36,
+    "captionMaxCharsPerLine": 15,
+    "captionMaxLines": 2,
+    "watermarkSize": 22
+  },
+  "images": {
+    "scrollPieces": 3,
+    "pieceSize": "1536x1024",
+    "seamOverlap": 64,
+    "note": "3 张同风格横图各裁 720x528 拼成长卷（共 2160 宽，含接缝交叉淡化），取 scrollScale 对应宽度"
+  },
+  "script": {
+    "mode": "changjuan",
+    "maxCaptionChars": 34,
+    "note": "单句字幕最多 34 字（2 行 x 15 字），过长要拆行/拆句"
+  },
+  "captionLeadIn": 0.32
+}
